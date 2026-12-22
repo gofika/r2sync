@@ -1,11 +1,9 @@
 module github.com/gofika/r2sync
 
-go 1.24
-
-toolchain go1.24.1
+go 1.25
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.47.5
+	github.com/aws/aws-sdk-go-v2 v1.51.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.10
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.114.0
 	github.com/gofika/fikamime v0.0.0-20241129155150-7a08acd1da80
@@ -26,5 +24,5 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sso v1.38.5 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.43.5 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sts v1.51.5 // indirect
-	github.com/aws/smithy-go v1.28.7 // indirect
+	github.com/aws/smithy-go v1.31.2 // indirect
 )
